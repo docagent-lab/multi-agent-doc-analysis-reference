@@ -1,0 +1,7 @@
+# Example configuration. Replace the placeholders before use.
+# This is a reference stub and does not connect to any service.
+
+model_id: "<MODEL_ID>"
+region: "<REGION>"
+input_path: "examples/sample_input.txt"
+output_path: "examples/sample_output.md"
